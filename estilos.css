@@ -27,13 +27,10 @@ ul {
 
 #artigo, #lista-de-artigos, #pagina-inicial{
 	background-color: #eeedf3;
-	
 	right: 10%;
-
 	height: 100%;
 	margin-top: 10px;
 	margin-left: 20px;
-
 	padding-left: 5%;
 	padding-right: 1%;
 	padding-top: 1%;
@@ -57,7 +54,6 @@ ul {
 	height: auto;
 	margin-left: 45px;
 	margin-right: 45px;
-
 	padding-left: 20px;
 	padding-right: 20px;
 	padding-top: 1%;
@@ -65,9 +61,15 @@ ul {
 	grid-column-start: 0;
 }
 
-.explorador-de-artigos a{
-	color: whitesmoke;
-	text-decoration: none;
+#explorador-de-artigos a {
+	display: block;
+	margin-bottom: 20px;
+	color:whitesmoke; 
+}
+
+.artigo p {
+	margin: 0 0 0 20px;
+	font-size: 18px;
 }
 
 #pagina-inicial h1 {
